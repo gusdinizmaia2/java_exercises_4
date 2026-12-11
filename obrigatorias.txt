@@ -1,0 +1,5 @@
+A — Média de números com menos de X algarismos
+B — Gráfico de classificações
+E — Algarismos em posições comuns
+G — Números de Armstrong
+M — Números com algarismos únicos

@@ -2,6 +2,15 @@ import java.util.Scanner;
 
 public class TaskA {
 
+//     a) Construa um módulo para determinar a quantidade de dígitos de um número dado como parâmetro. 
+ 
+// b) Utilizando o módulo anterior faça um programa que leia uma sequência de números inteiros com 
+// menos de N algarismos e determine a sua média. O valor de N deve ser o primeiro número a ser lido. A 
+// sequência termina quando for introduzido um número com N ou mais algarismos. 
+// A média deve ser visualizada com 2 casas decimais. 
+ 
+// c) Adapte o programa para terminar no máximo ao fim de K números introduzidos
+
     public static void main(String[] args) {
         
         Scanner scanner = new Scanner(System.in);
