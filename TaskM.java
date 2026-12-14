@@ -36,13 +36,13 @@ public class TaskM {
 
             if (counterRepeatedDigits == 0) {
                 uniqueDigits++;
-                str.append(number).append("\n"); // Guarda na tua StringBuilder
+                str.append(number).append("\n");
             }
 
             if (number < 0) {
                 negatives++;
             }
-            if (number > 0) { // Como o 0 dá break acima, aqui basta > 0
+            if (number > 0) {
                 positives++;
             }
 
