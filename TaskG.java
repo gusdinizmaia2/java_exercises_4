@@ -2,6 +2,20 @@ import java.util.Scanner;
 
 public class TaskG {
 
+    // Um número de Armstrong possui a seguinte característica: a soma dos
+    // algarismos elevados à
+    // quantidade de algarismos é igual ao próprio número.
+    // Por exemplo:
+    // 2 = 2^1 (1 algarismo => somar todos os algarismos elevados a 1)
+    // 407 =4^3 + 0^3 + 7^3 (3 algarismos => somar todos os algarismos elevados a 3)
+    // 1634 = 1^4 + 6^4 + 3^4 + 4^4 (4 algarismos => somar todos os algarismos
+    // elevados a 4)
+    // a) Construa um método para verificar se um número inteiro é um número de
+    // Armstrong.
+    // b) Faça um programa que imprima todos os números de Armstrong até um valor N
+    // inserido pelo
+    // utilizador.
+
     public static void main(String[] args) {
 
         Scanner scanner = new Scanner(System.in);
